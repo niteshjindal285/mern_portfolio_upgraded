@@ -630,6 +630,47 @@ export default function App() {
             <SkillBar skill="Mongo DB" percentage={50} />
             <SkillBar skill="MySQL" percentage={60} />
           </div>
+          <div className="skills-card ghl-skills-card">
+            <div className="ghl-skills-heading">
+              <div>
+                <span className="project-eyebrow">CRM · MARKETING AUTOMATION</span>
+                <h3>GoHighLevel (GHL)</h3>
+              </div>
+              <span className="ghl-mark">GHL</span>
+            </div>
+            <div className="ghl-skill-groups">
+              <div className="ghl-skill-group">
+                <h4>Funnels & websites</h4>
+                <div className="ghl-skill-tags">
+                  {["Landing pages", "Sales funnels", "Lead-gen funnels", "Niche templates", "Real estate", "Dental", "Gyms", "Coaching", "Agencies"].map((skill) => <span key={skill}>{skill}</span>)}
+                </div>
+              </div>
+              <div className="ghl-skill-group">
+                <h4>Automation workflows</h4>
+                <div className="ghl-skill-tags">
+                  {["Lead nurturing", "SMS & email follow-up", "WhatsApp follow-up", "Missed-call text-back", "Appointment reminders", "Review requests", "Trigger-based workflows"].map((skill) => <span key={skill}>{skill}</span>)}
+                </div>
+              </div>
+              <div className="ghl-skill-group">
+                <h4>CRM & booking</h4>
+                <div className="ghl-skill-tags">
+                  {["Pipelines", "Custom fields", "Tags & smart lists", "CRM setup", "Calendar setup", "Round-robin booking", "Payment-enabled booking"].map((skill) => <span key={skill}>{skill}</span>)}
+                </div>
+              </div>
+              <div className="ghl-skill-group">
+                <h4>Campaigns & integrations</h4>
+                <div className="ghl-skill-tags">
+                  {["Email templates", "Newsletters", "Bulk campaigns", "Snapshots", "Conversation AI", "Voice AI", "APIs & webhooks", "Zapier & Make", "Reputation management", "Memberships & courses"].map((skill) => <span key={skill}>{skill}</span>)}
+                </div>
+              </div>
+              <div className="ghl-skill-group ghl-proof-group">
+                <h4>Portfolio proof & walkthroughs</h4>
+                <div className="ghl-skill-tags">
+                  {["Funnel screenshots & live links", "Workflow walkthroughs", "Before-and-after CRM setup", "Case studies", "Client testimonials", "Certification badges", "Loom walkthrough videos"].map((skill) => <span key={skill}>{skill}</span>)}
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -712,6 +753,43 @@ export default function App() {
                 "PHP", "MySQL / PDO", "JavaScript", "HTML / CSS", "Composer",
                 "Dompdf", "PhpSpreadsheet", "PHPMailer", "PhpWord", "Docker", "Cron jobs",
               ].map((technology) => <span key={technology}>{technology}</span>)}
+            </div>
+            <div className="project-gallery" aria-label="MJR Group ERP screenshots">
+              {[
+                ["main-dashboard.png", "Main dashboard"],
+                ["analytics-dashboard.png", "Analytics dashboard"],
+                ["inventory-dashboard.png", "Inventory dashboard"],
+                ["finance-dashboard.png", "Finance dashboard"],
+                ["sales-module.png", "Sales module"],
+                ["production-orders.png", "Production orders"],
+                ["mrp-planning.png", "Material requirements planning"],
+                ["permissions.png", "Permissions dashboard"],
+              ].map(([image, label]) => {
+                const imageUrl = `${process.env.PUBLIC_URL}/images/mjr-erp/${image}`;
+                return (
+                  <button
+                    className="project-gallery-item"
+                    key={image}
+                    type="button"
+                    onClick={() => setModalImage({ src: imageUrl, alt: label })}
+                    aria-label={`View ${label} screenshot`}
+                  >
+                    <img src={imageUrl} alt={label} loading="lazy" />
+                    <span>{label}<i className="fas fa-external-link-alt" /></span>
+                  </button>
+                );
+              })}
+            </div>
+            <div className="project-featured-actions">
+              <a
+                href="http://89.167.47.67/mjr-erp/public/login.php"
+                className="view"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <i className="fas fa-external-link-alt" /> View live ERP
+              </a>
+              <span>Opens the MJR Group ERP login page</span>
             </div>
           </article>
           <article className="project glass">
@@ -843,6 +921,15 @@ export default function App() {
             {status === "success" && <p style={{ color: "green" }}>✅ Message sent successfully!</p>}
             {status === "error" && <p style={{ color: "red" }}>❌ Failed to send message. Try again.</p>}
           </div>
+        </div>
+      )}
+      {modalImage && (
+        <div className="image-preview-modal" onClick={() => setModalImage(null)}>
+          <button className="image-preview-close" type="button" onClick={() => setModalImage(null)} aria-label="Close screenshot preview">
+            <i className="fas fa-times" />
+          </button>
+          <img src={modalImage.src} alt={modalImage.alt} onClick={(e) => e.stopPropagation()} />
+          <p>{modalImage.alt}</p>
         </div>
       )}
       <footer className="footer">
