@@ -630,45 +630,34 @@ export default function App() {
             <SkillBar skill="Mongo DB" percentage={50} />
             <SkillBar skill="MySQL" percentage={60} />
           </div>
-          <div className="skills-card ghl-skills-card">
-            <div className="ghl-skills-heading">
-              <div>
-                <span className="project-eyebrow">CRM · MARKETING AUTOMATION</span>
-                <h3>GoHighLevel (GHL)</h3>
-              </div>
-              <span className="ghl-mark">GHL</span>
+          <div className="skills-card ghl-skill-card">
+            <h3>GoHighLevel: Funnels & Websites</h3>
+            <div className="ghl-skill-tags">
+              {["Landing pages", "Sales funnels", "Lead-gen funnels", "Niche templates", "Real estate", "Dental", "Gyms", "Coaching", "Agencies"].map((skill) => <span key={skill}>{skill}</span>)}
             </div>
-            <div className="ghl-skill-groups">
-              <div className="ghl-skill-group">
-                <h4>Funnels & websites</h4>
-                <div className="ghl-skill-tags">
-                  {["Landing pages", "Sales funnels", "Lead-gen funnels", "Niche templates", "Real estate", "Dental", "Gyms", "Coaching", "Agencies"].map((skill) => <span key={skill}>{skill}</span>)}
-                </div>
-              </div>
-              <div className="ghl-skill-group">
-                <h4>Automation workflows</h4>
-                <div className="ghl-skill-tags">
-                  {["Lead nurturing", "SMS & email follow-up", "WhatsApp follow-up", "Missed-call text-back", "Appointment reminders", "Review requests", "Trigger-based workflows"].map((skill) => <span key={skill}>{skill}</span>)}
-                </div>
-              </div>
-              <div className="ghl-skill-group">
-                <h4>CRM & booking</h4>
-                <div className="ghl-skill-tags">
-                  {["Pipelines", "Custom fields", "Tags & smart lists", "CRM setup", "Calendar setup", "Round-robin booking", "Payment-enabled booking"].map((skill) => <span key={skill}>{skill}</span>)}
-                </div>
-              </div>
-              <div className="ghl-skill-group">
-                <h4>Campaigns & integrations</h4>
-                <div className="ghl-skill-tags">
-                  {["Email templates", "Newsletters", "Bulk campaigns", "Snapshots", "Conversation AI", "Voice AI", "APIs & webhooks", "Zapier & Make", "Reputation management", "Memberships & courses"].map((skill) => <span key={skill}>{skill}</span>)}
-                </div>
-              </div>
-              <div className="ghl-skill-group ghl-proof-group">
-                <h4>Portfolio proof & walkthroughs</h4>
-                <div className="ghl-skill-tags">
-                  {["Funnel screenshots & live links", "Workflow walkthroughs", "Before-and-after CRM setup", "Case studies", "Client testimonials", "Certification badges", "Loom walkthrough videos"].map((skill) => <span key={skill}>{skill}</span>)}
-                </div>
-              </div>
+          </div>
+          <div className="skills-card ghl-skill-card">
+            <h3>GoHighLevel: Automation</h3>
+            <div className="ghl-skill-tags">
+              {["Lead nurturing", "SMS & email follow-up", "WhatsApp follow-up", "Missed-call text-back", "Appointment reminders", "Review requests", "Trigger-based workflows"].map((skill) => <span key={skill}>{skill}</span>)}
+            </div>
+          </div>
+          <div className="skills-card ghl-skill-card">
+            <h3>GoHighLevel: CRM & Booking</h3>
+            <div className="ghl-skill-tags">
+              {["Pipelines", "Custom fields", "Tags & smart lists", "CRM setup", "Calendar setup", "Round-robin booking", "Payment-enabled booking"].map((skill) => <span key={skill}>{skill}</span>)}
+            </div>
+          </div>
+          <div className="skills-card ghl-skill-card">
+            <h3>GoHighLevel: Campaigns & Integrations</h3>
+            <div className="ghl-skill-tags">
+              {["Email templates", "Newsletters", "Bulk campaigns", "Snapshots", "Conversation AI", "Voice AI", "APIs & webhooks", "Zapier & Make", "Reputation management", "Memberships & courses"].map((skill) => <span key={skill}>{skill}</span>)}
+            </div>
+          </div>
+          <div className="skills-card ghl-skill-card">
+            <h3>GoHighLevel: Proof & Walkthroughs</h3>
+            <div className="ghl-skill-tags">
+              {["Funnel screenshots & live links", "Workflow walkthroughs", "Before-and-after CRM setup", "Case studies", "Client testimonials", "Certification badges", "Loom walkthrough videos"].map((skill) => <span key={skill}>{skill}</span>)}
             </div>
           </div>
         </div>
@@ -727,70 +716,17 @@ export default function App() {
       <section id="projects" className="projects fade-in">
         <h2>Projects</h2>
         <div className="project-list">
-          <article className="project glass project-featured">
-            <div className="project-featured-top">
-              <div>
-                <span className="project-eyebrow">FEATURED · ENTERPRISE ERP</span>
-                <h3>MJR Group ERP</h3>
-                <p>
-                  A full-featured ERP for a multi-company business, covering inventory,
-                  purchasing, sales, accounting, production, projects and analytics.
-                  Includes role-based access control and automated PDF, Excel and email workflows.
-                </p>
-              </div>
-              <span className="project-scale">12+ modules <i>·</i> 88 database tables</span>
-            </div>
-            <div className="project-highlights">
-              <div><strong>Finance</strong><span>General ledger, financial statements, reconciliation, payroll and fixed assets</span></div>
-              <div><strong>Inventory</strong><span>Multi-warehouse stock, stock takes, aging, ABC analysis and automated reorder</span></div>
-              <div><strong>Procurement</strong><span>Requisition → purchase order → goods receipt, with multi-currency and landed costs</span></div>
-              <div><strong>Production & MRP</strong><span>BOMs, work orders, material requirements and planned orders</span></div>
-              <div><strong>Access & analytics</strong><span>Multi-company RBAC, granular permissions and rule-based customer segmentation and churn-risk insights</span></div>
-              <div><strong>Business documents</strong><span>PDF invoices and quotes, Excel import/export, and SMTP email</span></div>
-            </div>
-            <div className="project-tech" aria-label="Technology stack">
-              {[
-                "PHP", "MySQL / PDO", "JavaScript", "HTML / CSS", "Composer",
-                "Dompdf", "PhpSpreadsheet", "PHPMailer", "PhpWord", "Docker", "Cron jobs",
-              ].map((technology) => <span key={technology}>{technology}</span>)}
-            </div>
-            <div className="project-gallery" aria-label="MJR Group ERP screenshots">
-              {[
-                ["main-dashboard.png", "Main dashboard"],
-                ["analytics-dashboard.png", "Analytics dashboard"],
-                ["inventory-dashboard.png", "Inventory dashboard"],
-                ["finance-dashboard.png", "Finance dashboard"],
-                ["sales-module.png", "Sales module"],
-                ["production-orders.png", "Production orders"],
-                ["mrp-planning.png", "Material requirements planning"],
-                ["permissions.png", "Permissions dashboard"],
-              ].map(([image, label]) => {
-                const imageUrl = `${process.env.PUBLIC_URL}/images/mjr-erp/${image}`;
-                return (
-                  <button
-                    className="project-gallery-item"
-                    key={image}
-                    type="button"
-                    onClick={() => setModalImage({ src: imageUrl, alt: label })}
-                    aria-label={`View ${label} screenshot`}
-                  >
-                    <img src={imageUrl} alt={label} loading="lazy" />
-                    <span>{label}<i className="fas fa-external-link-alt" /></span>
-                  </button>
-                );
-              })}
-            </div>
-            <div className="project-featured-actions">
-              <a
-                href="http://89.167.47.67/mjr-erp/public/login.php"
-                className="view"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <i className="fas fa-external-link-alt" /> View live ERP
-              </a>
-              <span>Opens the MJR Group ERP login page</span>
-            </div>
+          <article className="project glass">
+            <h3>MJR Group ERP</h3>
+            <p>Tech used: PHP, MySQL, JavaScript, Docker</p>
+            <a
+              href="http://89.167.47.67/mjr-erp/public/login.php"
+              className="view"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <i className="fas fa-external-link-alt" /> View live ERP
+            </a>
           </article>
           <article className="project glass">
             <h3>Online Blood Arranging System</h3>
@@ -813,6 +749,59 @@ export default function App() {
               <i className="fas fa-external-link-alt"></i> Live / Repo
             </a>
           </article>
+        </div>
+      </section>
+
+      <section id="mjr-details" className="mjr-brief-section">
+        <div className="mjr-brief-heading">
+          <div>
+            <span className="project-eyebrow">PROJECT OVERVIEW</span>
+            <h2>Brief info related to project</h2>
+            <p>
+              MJR Group ERP is a PHP and MySQL business management system built for
+              multi-company operations. It brings finance, inventory, procurement,
+              sales and production workflows together with granular role-based access.
+            </p>
+          </div>
+          <span className="project-scale">12+ modules <i>?</i> ~88 database tables</span>
+        </div>
+        <div className="project-highlights">
+          <div><strong>Finance & accounting</strong><span>General ledger, trial balance, financial statements, bank reconciliation, payroll and fixed-asset depreciation</span></div>
+          <div><strong>Inventory</strong><span>Multi-warehouse stock, stock takes, stock aging, ABC analysis, valuation and automated reorder</span></div>
+          <div><strong>Procurement</strong><span>Requisition ? purchase order ? goods receipt, with multi-currency and landed costs</span></div>
+          <div><strong>Sales & projects</strong><span>Quotes, orders, invoices, returns, customer accounts, project phases and expenses</span></div>
+          <div><strong>Production & MRP</strong><span>BOMs, work orders, production tracking, material requirements and planned orders</span></div>
+          <div><strong>Access & analytics</strong><span>Company-level RBAC, granular permissions, dashboards and rule-based customer/churn insights</span></div>
+        </div>
+        <div className="project-tech" aria-label="Technology stack">
+          {["PHP", "MySQL / PDO", "JavaScript", "HTML / CSS", "Composer", "Dompdf", "PhpSpreadsheet", "PHPMailer", "PhpWord", "Docker", "Cron jobs"].map((technology) => <span key={technology}>{technology}</span>)}
+        </div>
+        <h3 className="mjr-gallery-heading">Project screenshots</h3>
+        <div className="project-gallery" aria-label="MJR Group ERP screenshots">
+          {[
+            ["main-dashboard.png", "Main dashboard"],
+            ["analytics-dashboard.png", "Analytics dashboard"],
+            ["inventory-dashboard.png", "Inventory dashboard"],
+            ["finance-dashboard.png", "Finance dashboard"],
+            ["sales-module.png", "Sales module"],
+            ["production-orders.png", "Production orders"],
+            ["mrp-planning.png", "Material requirements planning"],
+            ["permissions.png", "Permissions dashboard"],
+          ].map(([image, label]) => {
+            const imageUrl = `${process.env.PUBLIC_URL}/images/mjr-erp/${image}`;
+            return (
+              <button
+                className="project-gallery-item"
+                key={image}
+                type="button"
+                onClick={() => setModalImage({ src: imageUrl, alt: label })}
+                aria-label={`View ${label} screenshot`}
+              >
+                <img src={imageUrl} alt={label} loading="lazy" />
+                <span>{label}<i className="fas fa-external-link-alt" /></span>
+              </button>
+            );
+          })}
         </div>
       </section>
 
