@@ -877,6 +877,20 @@ section, #work { max-width: 1180px; margin: 0 auto; padding: 72px 28px; animatio
 .project { min-height: 185px; transition: transform .2s ease, border-color .2s ease; }
 .project h3 { font-size: 1.18rem; letter-spacing: -.03em; }
 .project p { color: var(--muted); font-size: .9rem; line-height: 1.65; }
+.project-featured { grid-column: 1 / -1; padding: clamp(24px, 4vw, 42px); }
+.project-featured-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 24px; }
+.project-featured-top > div { max-width: 760px; }
+.project-eyebrow { color: var(--accent); font-size: .7rem; font-weight: 750; letter-spacing: .15em; }
+.project-featured h3 { margin: 12px 0; font-size: clamp(1.8rem, 4vw, 2.8rem); }
+.project-featured p { max-width: 740px; font-size: 1rem; }
+.project-scale { flex: 0 0 auto; padding: 10px 13px; border: 1px solid var(--line); border-radius: 7px; color: var(--paper); font-size: .77rem; }
+.project-scale i { padding: 0 4px; color: var(--accent); font-style: normal; }
+.project-highlights { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1px; margin: 28px 0 22px; overflow: hidden; border: 1px solid var(--line); border-radius: 9px; background: var(--line); }
+.project-highlights > div { display: flex; flex-direction: column; gap: 8px; min-height: 105px; padding: 17px; background: var(--panel); }
+.project-highlights strong { color: var(--paper); font-size: .87rem; }
+.project-highlights span { color: var(--muted); font-size: .8rem; line-height: 1.55; }
+.project-tech { display: flex; flex-wrap: wrap; gap: 8px; }
+.project-tech span { padding: 6px 10px; border: 1px solid var(--line); border-radius: 5px; color: var(--muted); font-size: .72rem; }
 .view { display: inline-flex; min-height: 38px; padding: 0 13px; font-size: .8rem; text-decoration: none; }
 .certifications-section { max-width: none; padding: 72px max(28px, calc((100vw - 1124px) / 2)); background: #141713; }
 .cert-heading { text-align: left; }
@@ -906,6 +920,7 @@ section, #work { max-width: 1180px; margin: 0 auto; padding: 72px 28px; animatio
   .hero-container { gap: 34px; }
   .hero-image img { width: 220px; height: 290px; }
   .skills-container, .project-list, .cert-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .project-highlights { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 600px) {
   html { scroll-padding-top: 70px; }
@@ -921,6 +936,9 @@ section, #work { max-width: 1180px; margin: 0 auto; padding: 72px 28px; animatio
   .about-details { min-width: 0; }
   .about-info { flex-direction: column; gap: 0; }
   .skills-container, .project-list, .cert-grid { grid-template-columns: 1fr; }
+  .project-featured-top { flex-direction: column; }
+  .project-scale { white-space: nowrap; }
+  .project-highlights { grid-template-columns: 1fr; }
   .certifications-section { padding: 54px 20px; }
   .cert-card, .cert-card a { min-height: 190px; }
   .education-container li { flex-wrap: wrap; }

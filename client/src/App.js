@@ -686,6 +686,34 @@ export default function App() {
       <section id="projects" className="projects fade-in">
         <h2>Projects</h2>
         <div className="project-list">
+          <article className="project glass project-featured">
+            <div className="project-featured-top">
+              <div>
+                <span className="project-eyebrow">FEATURED · ENTERPRISE ERP</span>
+                <h3>MJR Group ERP</h3>
+                <p>
+                  A full-featured ERP for a multi-company business, covering inventory,
+                  purchasing, sales, accounting, production, projects and analytics.
+                  Includes role-based access control and automated PDF, Excel and email workflows.
+                </p>
+              </div>
+              <span className="project-scale">12+ modules <i>·</i> 88 database tables</span>
+            </div>
+            <div className="project-highlights">
+              <div><strong>Finance</strong><span>General ledger, financial statements, reconciliation, payroll and fixed assets</span></div>
+              <div><strong>Inventory</strong><span>Multi-warehouse stock, stock takes, aging, ABC analysis and automated reorder</span></div>
+              <div><strong>Procurement</strong><span>Requisition → purchase order → goods receipt, with multi-currency and landed costs</span></div>
+              <div><strong>Production & MRP</strong><span>BOMs, work orders, material requirements and planned orders</span></div>
+              <div><strong>Access & analytics</strong><span>Multi-company RBAC, granular permissions and rule-based customer segmentation and churn-risk insights</span></div>
+              <div><strong>Business documents</strong><span>PDF invoices and quotes, Excel import/export, and SMTP email</span></div>
+            </div>
+            <div className="project-tech" aria-label="Technology stack">
+              {[
+                "PHP", "MySQL / PDO", "JavaScript", "HTML / CSS", "Composer",
+                "Dompdf", "PhpSpreadsheet", "PHPMailer", "PhpWord", "Docker", "Cron jobs",
+              ].map((technology) => <span key={technology}>{technology}</span>)}
+            </div>
+          </article>
           <article className="project glass">
             <h3>Online Blood Arranging System</h3>
             <p>Tech used: React, Node, MongoDB</p>
