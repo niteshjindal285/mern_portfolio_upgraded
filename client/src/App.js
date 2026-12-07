@@ -468,7 +468,7 @@ export default function App() {
   const [showContactForm, setShowContactForm] = useState(false);
   const [status, setStatus] = useState(""); // ✅ for contact form status
   // Dynamic titles
-  const titles = ["Web Developer", "Software Developer", "Problem Solver"];
+  const titles = ["Web Developer", "Software Developer", "Problem Solver", "Free Lancer"];
   const [currentTitleIndex, setCurrentTitleIndex] = useState(0);
 
   useEffect(() => {
@@ -616,6 +616,7 @@ export default function App() {
             <SkillBar skill="HTML-CSS" percentage={80} />
             <SkillBar skill="JavaScript" percentage={60} />
             <SkillBar skill="React JS" percentage={60} />
+            <SkillBar skill="Node JS" percentage={50} />
           </div>
           <div className="skills-card">
             <h3>Programming Language</h3>
@@ -662,6 +663,20 @@ export default function App() {
               <a href={`${process.env.PUBLIC_URL}/pdfs/Nitesh_Jindal_Certificate_1.pdf`} target="_blank" rel="noreferrer">
                 <i className="fas fa-external-link-alt"></i> View Certificate
               </a>
+            </div>
+          </div>
+          <div className="company-card">
+            <div className="company-header">
+              <div className="company-icon"><i className="fas fa-building"></i></div>
+              <div className="company-name">Mitash Digital</div>
+            </div>
+            <div className="company-content">
+              <p><i className="fas fa-laptop-code"></i> Full Stack Developer</p>
+              <p><i className="fas fa-calendar-alt"></i> January 2026 - Present</p>
+              <p><i className="fas fa-map-marker-alt"></i> Jaipur, India</p>
+              {/* <a href={`${process.env.PUBLIC_URL}/pdfs/Nitesh_Jindal_Certificate_1.pdf`} target="_blank" rel="noreferrer">
+                <i className="fas fa-external-link-alt"></i> View Certificate
+              </a> */}
             </div>
           </div>
         </div>
