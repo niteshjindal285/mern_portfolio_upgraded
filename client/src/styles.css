@@ -888,6 +888,7 @@ section, #work { max-width: 1180px; margin: 0 auto; padding: 72px 28px; animatio
 .mjr-brief-heading { display: flex; align-items: flex-start; justify-content: space-between; gap: 28px; margin: 0 auto 32px; }
 .mjr-brief-heading > div { max-width: 760px; }
 .mjr-brief-heading h2 { margin: 10px 0 14px; color: var(--paper); font-size: clamp(2rem, 4vw, 3rem); letter-spacing: -.06em; }
+.mjr-brief-heading .mjr-project-name { margin: 0 0 10px; color: var(--accent); font-size: clamp(1.25rem, 2.2vw, 1.65rem); letter-spacing: -.035em; }
 .mjr-brief-heading p { margin: 0; color: var(--muted); font-size: .98rem; line-height: 1.75; }
 .mjr-gallery-heading { margin: 32px 0 0; color: var(--paper); font-size: 1.15rem; }
 .project-highlights { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1px; margin: 28px 0 22px; overflow: hidden; border: 1px solid var(--line); border-radius: 9px; background: var(--line); }

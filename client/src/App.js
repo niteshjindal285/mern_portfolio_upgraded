@@ -757,6 +757,7 @@ export default function App() {
           <div>
             <span className="project-eyebrow">PROJECT OVERVIEW</span>
             <h2>Brief info related to project</h2>
+            <h3 className="mjr-project-name">MJR Group ERP</h3>
             <p>
               MJR Group ERP is a PHP and MySQL business management system built for
               multi-company operations. It brings finance, inventory, procurement,
